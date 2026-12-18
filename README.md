@@ -4,7 +4,7 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 ## Download
 
-**[Download Sidelight 1.0.9](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.0.9.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
+**[Download Sidelight 1.1.0](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.1.0.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
 
 ## Install
 
@@ -16,7 +16,11 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 After that, Sidelight updates itself: **More › Check for updates**.
 
-## What's new in 1.0.9
+## What's new in 1.1.0
+
+- The focus timer gets its own edge (bottom by default), so notifications never cover it. If you put it on the same edge, it shows as a thin line on top.
+
+## 1.0.9
 
 - Several waiting notifications blend their colors along the edge, so you can tell who's waiting at a glance.
 - Choose which screen shows notifications, and which shows the focus timer.
