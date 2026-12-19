@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "url": "https://raw.githubusercontent.com/learning-resource-80085/sidelight-releases/main/Sidelight-1.1.1.zip",
-  "notes": "Pick the timer's edge the same way as the glow. On a shared edge the timer runs as a crisp line in front of notifications. Focus color is now lime, clear of Calendar's amber."
+  "version": "1.2.4",
+  "url": "https://raw.githubusercontent.com/learning-resource-80085/sidelight-releases/main/Sidelight-1.2.4.zip",
+  "notes": "Relaxing sounds when focus and break rounds change, with five sets to choose from. Pulse styles for apps and people. Timer can shrink to the middle or stay solid. Starts at login by default."
 }

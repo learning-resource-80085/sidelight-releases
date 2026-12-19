@@ -4,7 +4,7 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 ## Download
 
-**[Download Sidelight 1.1.1](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.1.1.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
+**[Download Sidelight 1.2.4](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.2.4.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
 
 ## Install
 
@@ -16,7 +16,16 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 After that, Sidelight updates itself: **More › Check for updates**.
 
-## What's new in 1.1.1
+## What's new in 1.2.4
+
+- Soft sounds when a break starts and when focus starts again. Pick from Chime, Kalimba, Bowl, Glass or Swell, or turn them off.
+- Pulse styles: Breathe, Middle out, Edges in or Sweep, per app or per person.
+- People: give someone their own color and pulse, whichever app they message from.
+- The focus timer can shrink to the middle or stay solid, and it refills instead of sending a notification.
+- Off-screen glow now looks right on any screen shape, ultrawide included.
+- Glow starts on the top edge, the timer on the left, and Sidelight starts at login.
+
+## 1.1.1
 
 - Pick the focus timer's edge with the same screen diagram as the glow.
 - On a shared edge, the timer runs as a crisp line in front of notifications and keeps counting down.
