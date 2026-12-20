@@ -4,19 +4,26 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 ## Download
 
-**[Download Sidelight 1.2.4](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.2.4.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
+**[Download Sidelight 1.3.0](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.3.0.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
 
 ## Install
 
 1. Open the download and drag **Sidelight** into **Applications**.
 2. Open Sidelight. macOS will say it can't verify the developer, because Sidelight isn't notarized by Apple yet.
 3. Open **System Settings › Privacy & Security**, scroll down, and click **Open Anyway** next to Sidelight. You only do this once.
-4. Sidelight lives in the menu bar (a small glowing screen). Click it for settings.
-5. Under **More**, give Sidelight access to notifications (Full Disk Access), then quit and reopen it.
+4. Sidelight opens its Settings window. Under **General**, click **Give access…**. System Settings opens with Sidelight already in the Full Disk Access list: switch it on, then click **Reopen Sidelight**.
+5. From then on, Sidelight lives in the menu bar (a small glowing screen). Click it for quick controls; choose **Settings…** for everything else.
 
-After that, Sidelight updates itself: **More › Check for updates**.
+After that, Sidelight updates itself: **Settings › Updates & Feedback**.
 
-## What's new in 1.2.4
+## What's new in 1.3.0
+
+- A simpler menu bar panel: Focus, Resting glow, Sounds and Pause as quick tiles, plus your waiting notifications.
+- A full Settings window with a sidebar, like System Settings. Turn on **Show advanced options** for fine-tuning.
+- Easier setup: Sidelight now shows up in Full Disk Access on its own, with a Reopen button to finish.
+- A brighter, crisper default glow, and starts at login.
+
+## 1.2.4
 
 - Soft sounds when a break starts and when focus starts again. Pick from Chime, Kalimba, Bowl, Glass or Swell, or turn them off.
 - Pulse styles: Breathe, Middle out, Edges in or Sweep, per app or per person.
@@ -44,4 +51,4 @@ After that, Sidelight updates itself: **More › Check for updates**.
 
 ## Feedback
 
-Use **More › Feedback** in the app, or email sidelight.app@gmail.com.
+Use **Settings › Updates & Feedback** in the app, or email sidelight.app@gmail.com.
