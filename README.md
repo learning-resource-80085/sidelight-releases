@@ -4,7 +4,7 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 ## Download
 
-**[Download Sidelight 1.3.0](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.3.0.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
+**[Download Sidelight 1.4.0](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.4.0.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
 
 ## Install
 
@@ -16,7 +16,14 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 After that, Sidelight updates itself: **Settings › Updates & Feedback**.
 
-## What's new in 1.3.0
+## What's new in 1.4.0
+
+- Focus rounds now count toward a daily goal (8 by default, about 4 hours of real focus). See it in the menu bar panel and Settings › Focus.
+- A "Still focusing?" check-in after a few rounds, or right away if you've stepped away. No answer in 10 minutes and the timer stops, so it can't run all night.
+- Eye breaks: every 20 minutes of screen time, every edge glows for 20 seconds as a cue to look into the distance.
+- The glow hides automatically while you share or record your screen (Zoom, Meet, Teams and more). Settings › General asks for Screen Recording access the first time.
+
+## 1.3.0
 
 - A simpler menu bar panel: Focus, Resting glow, Sounds and Pause as quick tiles, plus your waiting notifications.
 - A full Settings window with a sidebar, like System Settings. Turn on **Show advanced options** for fine-tuning.
