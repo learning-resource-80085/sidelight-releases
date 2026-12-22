@@ -4,7 +4,7 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 ## Download
 
-**[Download Sidelight 1.4.0](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.4.0.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
+**[Download Sidelight 1.4.1](https://github.com/learning-resource-80085/sidelight-releases/raw/main/Sidelight-1.4.1.dmg)** (macOS 13 Ventura or later, Apple silicon and Intel)
 
 ## Install
 
@@ -16,7 +16,13 @@ Notifications as a soft glow at the edge of your Mac's screen.
 
 After that, Sidelight updates itself: **Settings › Updates & Feedback**.
 
-## What's new in 1.4.0
+## What's new in 1.4.1
+
+- Timers from the Clock app or Siri show as a thin gold line on your timer edge, shrinking in from both ends. When one ends, it pulses until you swipe it away.
+- Clear a notification on your Mac, or read it in its app, and its glow clears too. (Settings › Notifications › Clear when cleared on the Mac.)
+- Eye breaks are calmer: a soft blue on your usual glow edges, a small card that says what it is, and no sound unless you turn it on.
+
+## 1.4.0
 
 - Focus rounds now count toward a daily goal (8 by default, about 4 hours of real focus). See it in the menu bar panel and Settings › Focus.
 - A "Still focusing?" check-in after a few rounds, or right away if you've stepped away. No answer in 10 minutes and the timer stops, so it can't run all night.
